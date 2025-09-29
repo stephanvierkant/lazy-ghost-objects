@@ -1,0 +1,19 @@
+
+services:
+###> doctrine/doctrine-bundle ###
+  database:
+    image: mariadb:10.11
+    ports:
+      - "3308:3306"
+    volumes:
+      - database_data:/var/lib/mysql
+    environment:
+      MARIADB_ROOT_PASSWORD: e7311b5997195c87a924ff5217c6f188
+      TZ: 'Europe/Amsterdam'
+      MARIADB_AUTO_UPGRADE: 1
+###< doctrine/doctrine-bundle ###
+
+volumes:
+###> doctrine/doctrine-bundle ###
+  database_data:
+###< doctrine/doctrine-bundle ###
